@@ -1,0 +1,13 @@
+package com.example8;
+
+import java.io.FileInputStream;
+
+
+public class ReadFileDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		FileInputStream fs =new FileInputStream("data.txt");
+	}
+
+}

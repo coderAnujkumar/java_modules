@@ -1,0 +1,7 @@
+import java.util.*;
+
+import jdk.internal.org.jline.terminal.TerminalBuilder.SystemOutput;
+public class StudentNotFoundException extends Exception{
+	Scanner sc=new Scanner(System.in);
+	SystemOutput
+}

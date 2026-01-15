@@ -1,0 +1,13 @@
+package employecreationsystem;
+
+public class WageEmployee extends Employees{
+	private int hours;
+	private int rate; 
+	
+	public WageEmployee(int hours,int rate){
+		super();
+		this.hours=hours;
+		this.rate=rate;
+	}
+
+}

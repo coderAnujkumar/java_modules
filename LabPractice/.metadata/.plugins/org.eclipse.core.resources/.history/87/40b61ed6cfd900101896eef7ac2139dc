@@ -1,0 +1,22 @@
+package core.example;
+
+import java.util.Scanner;
+
+public class MenuDrivenMain {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Scanner sc=new Scanner(System.in);
+		int ch=sc.nextInt();
+		
+		do {
+			System.out.println("\n1 Insert");
+            System.out.println("2 Display");
+            System.out.println("3 Update");
+            System.out.println("4 Delete");
+            System.out.println("5 Exit");
+            ch = sc.nextInt();
+		}
+	}
+
+}

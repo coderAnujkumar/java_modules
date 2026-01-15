@@ -1,0 +1,22 @@
+package org.ycpait.DemoArraylist;
+
+import java.util.List;
+import java.util.Vector;
+public class DemoVector {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		List arr;
+		arr= new Vector();
+		arr.add("Anuj");
+		arr.add("Aniket");
+		arr.add("Shweta");
+		arr.add("Ankur");
+		arr.add("Arijit");
+		System.out.println(arr);
+		System.out.println(arr.size());
+		
+
+	}
+
+}

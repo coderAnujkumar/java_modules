@@ -1,0 +1,13 @@
+package employecreationsystem;
+
+public class EmployeeCreationSystem {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Employees e1=new Employees(1,"Anuj",10000);
+		e1.showDetails();
+		Employees e2=new Employees(1,"Aniket",1000000);
+		e2.showDetails();
+	}
+
+}

@@ -1,0 +1,7 @@
+package studentmanagement;
+
+public class StudentNotFound {
+	
+	StudentNotFoundException e=new StudentNotFoundException();
+	throw e;
+}

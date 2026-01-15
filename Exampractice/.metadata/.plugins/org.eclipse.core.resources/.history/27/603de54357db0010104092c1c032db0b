@@ -1,0 +1,64 @@
+package com.example;
+//1. Class &amp; Object + Constructor
+//Write a Java class BankAccount with fields: accountNo, name, balance.
+//Tasks:
+// Create parameterized constructor
+// Implement deposit(), withdraw(), display() methods
+// Write main() to create 2 accounts and perform operations.
+
+
+
+public class BanksAccount {
+	
+		private int accountNo;
+		private String name ;
+		private int balance;
+		
+		
+		public int getAccountNo() {
+			return accountNo;
+		}
+		public BanksAccount(int accountNo, String name, int balance) {
+			super();
+			this.accountNo = accountNo;
+			this.name = name;
+			this.balance = balance;
+		}
+		public void setAccountNo(int accountNo) {
+			this.accountNo = accountNo;
+		}
+		public String getName() {
+			return name;
+		}
+		public void setName(String name) {
+			this.name = name;
+		}
+		public int getBalance() {
+			return balance;
+		}
+		public void setBalance(int balance) {
+			this.balance = balance;
+		}
+		public int diposit(int valu) {
+			this.balance=balance+valu;
+			return balance;
+		}
+		public int withdraw(int valu) {
+			this.balance=balance-valu;
+			return balance;
+		}
+		public void display() {
+		    System.out.println("BankAccount [accountNo=" + accountNo +
+		                       ", name=" + name +
+		                       ", balance=" + balance + "]");
+		}
+
+		@Override
+		public String toString() {
+			return "BankAccount [accountNo=" + accountNo + ", name=" + name + ", balance=" + balance + "]";
+		}
+		
+		
+	}
+	
+

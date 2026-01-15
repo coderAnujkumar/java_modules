@@ -1,0 +1,18 @@
+package com.example;
+//1. Class &amp; Object + Constructor
+//Write a Java class BankAccount with fields: accountNo, name, balance.
+//Tasks:
+// Create parameterized constructor
+// Implement deposit(), withdraw(), display() methods
+// Write main() to create 2 accounts and perform operations.
+
+
+
+public class BanksAccount {
+	public class BankAccount{
+		private accountNo;
+		private name ;
+		private balance;
+	}
+	
+}

@@ -1,0 +1,4 @@
+
+public interface StringJoiner {
+	string join(String s1,String s2);
+}

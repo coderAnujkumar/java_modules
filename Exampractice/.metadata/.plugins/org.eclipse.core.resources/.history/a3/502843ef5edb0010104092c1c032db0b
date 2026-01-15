@@ -1,0 +1,34 @@
+package com.example3;
+
+import java.util.Scanner;
+
+public class AbstractDemo {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        // Circle input
+        System.out.print("Enter radius of circle: ");
+        double r = sc.nextDouble();
+
+        Shape c = new Circle(r);   // abstract reference
+        c.areas();
+        c.Perimeter();
+
+        System.out.println("-------------------");
+
+        // Rectangle input
+        System.out.print("Enter length of rectangle: ");
+        double l = sc.nextDouble();
+
+        System.out.print("Enter breadth of rectangle: ");
+        double b = sc.nextDouble();
+
+        Shape rect = new Rectangle(l, b); // abstract reference
+        rect.Area();
+        rect.Perimeter();
+
+        sc.close();
+    }
+}

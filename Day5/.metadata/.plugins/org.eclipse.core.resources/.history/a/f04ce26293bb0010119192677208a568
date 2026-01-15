@@ -1,0 +1,5 @@
+package org.ycp.studentmanagmentapp.entity;
+
+public class Trainer {
+
+}

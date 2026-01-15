@@ -1,0 +1,125 @@
+package studentmanagement;
+import java.util.*;
+
+public class StudentManagmentApplication {
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        Student[] students = new Student[2];
+        int count = 0;
+        int choice;
+        int index=0;
+
+        do {
+            System.out.println("\n--- Student Management System ---");
+            System.out.println("1. Register new student");
+            System.out.println("2. Show details");
+            System.out.println("-1. Exit");
+            System.out.print("Enter your choice: ");
+            choice = sc.nextInt();
+
+            switch (choice) {
+                case 1:
+                	
+//                        System.out.print("Enter Student ID: ");
+//                        int rollNumber = sc.nextInt();
+//                        sc.nextLine();
+//                        System.out.print("Enter Student Name:");
+//                        String name = sc.nextLine();
+//                        System.out.print("Enter Student Marks:");
+//                        int Marks = sc.nextInt();
+//                        sc.nextLine();
+//                        students[count] = new Student(rollNumber,name,Marks);
+//                        count++;
+                        if(index<=students.length) {
+                        	students[index]=new Student(1,"Anuj",99.9f);
+                        	index++;
+                            System.out.println("Student registered successfully!");
+                        }
+                        else {
+                        	System.err.println("limit Exceeded");
+                        }
+                        
+              
+                    break;
+
+                case 2:
+                    System.out.println("--- Registered Students ---");
+                    
+//                    for (int i = 0; i < count; i++) {
+//                       students[i].display();
+//                       System.out.println("---------------------");
+//                    }
+                    for(Student stu: students) {
+                    	if(stu!=null) {
+                    		stu.display();
+                    	}
+                    }
+                    
+                    break;
+
+                case -1:
+                    System.out.println("Exiting...");
+                    break;
+
+                default:
+                    System.out.println("Invalid choice! Try again.");
+            }
+
+        } while (choice != -1);
+
+        sc.close();
+        System.out.println("----------------------");
+        Scanner sc = new Scanner(System.in);
+        Student[] students = new Student[2];
+        int count = 0;
+        int choice;
+        int index=0;
+
+        do {
+            System.out.println("\n--- Student Management System ---");
+            System.out.println("1. Register new student");
+            System.out.println("2. Show details");
+            System.out.println("-1. Exit");
+            System.out.print("Enter your choice: ");
+            choice = sc.nextInt();
+
+            switch (choice) {
+                case 1:
+                        if(index<=students.length) {
+                        	students[index]=new Student(1,"Anuj",99.9f);
+                        	index++;
+                            System.out.println("Student registered successfully!");
+                        }
+                        else {
+                        	System.err.println("limit Exceeded");
+                        }
+                        
+              
+                    break;
+
+                case 2:
+                    System.out.println("--- Registered Students ---");
+                    
+                    for(Student stu: students) {
+                    	if(stu!=null) {
+                    		stu.display();
+                    	}
+                    }
+                    
+                    break;
+
+                case -1:
+                    System.out.println("Exiting...");
+                    break;
+
+                default:
+                    System.out.println("Invalid choice! Try again.");
+            }
+
+        } while (choice != -1);
+
+        sc.close();
+        
+    }
+}

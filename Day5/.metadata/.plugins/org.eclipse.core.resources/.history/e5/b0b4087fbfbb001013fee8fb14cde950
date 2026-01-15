@@ -1,0 +1,6 @@
+@FunctionInterface
+public interface Printable {
+	 int print{
+		
+	}
+}

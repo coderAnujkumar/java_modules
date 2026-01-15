@@ -1,0 +1,47 @@
+
+Invalid Combination :
+1.just writing try is not valid
+try{
+
+}catch(){
+
+}
+2. no statement comes between try catch block 
+    try {
+		int result=num1/num2;
+		System.out.println("Result is = " + result);
+	}
+    system.out.println("IN BETWEEN"); // error 
+	catch(ArithmeticException e){
+		System.out.println(" can not divide by zero");
+	}
+3. one try can be followed by multiple catch block 
+        try {
+			System.out.println(args[0]);
+			System.out.println(1/0);
+		}
+		catch(ArithmeticException e) {
+			System.out.println("cannot divid by zero");
+			
+		}
+		catch(ArrayIndexOutOfBoundsException e) {
+			System.out.println("Array index outof bound");
+		}   
+
+4. try{
+
+}catch(){
+
+}finally{
+
+}
+
+5. try without catch but with finaly executed fine; Exception are not handling in this case
+try{
+			System.out.println("in try");
+			System.out.println(1/1);
+
+		}finally{
+			System.out.println("Finally");
+		    
+		}

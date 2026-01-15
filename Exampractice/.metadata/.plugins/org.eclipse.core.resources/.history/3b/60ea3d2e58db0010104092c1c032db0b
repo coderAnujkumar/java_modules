@@ -1,0 +1,15 @@
+package com.example2;
+
+//2. Inheritance + Method Overriding
+//Create a program using Single Inheritance:
+// Class Employee → name, id, salary
+// Class Manager → inherits salary, adds incentive
+// Override a method calculateSalary()
+//Demonstrate overriding in main().
+public class Manager extends Employes {
+	
+	private String Name;
+	private int id;
+	private int salary;
+
+}

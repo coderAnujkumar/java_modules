@@ -1,0 +1,19 @@
+import java.io.FileOutputStream;
+import java.io.ObjectOutputStream;
+
+public class DemoSerialization {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		FileOutputStream fos=null;
+		ObjectOutputStream oos=null;
+		try {
+			fos=new FileOutputStream("students.txt");
+			oos=new ObjectOutputStream(fos);
+			
+		}catch(FileNotF) {
+			e.printStackTrace();
+		}
+	}
+
+}

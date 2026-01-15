@@ -1,0 +1,11 @@
+package studentmanagement;
+
+public class StudentNotFoundException extends Exception {
+	
+	    StudentNotFoundException() {
+	        
+	    }	
+	    StudentNotFoundException(String message) {
+	        super(message);
+	    }	
+}

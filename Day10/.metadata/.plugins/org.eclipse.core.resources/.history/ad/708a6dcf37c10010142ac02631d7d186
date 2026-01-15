@@ -1,0 +1,32 @@
+package example.jdbc;
+import java.sql.*;
+public class DataRetrievalMain {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		// program to retrieve data from DB using SELECT query and Disply it.
+		
+//		step 1. load the driver : driver is a java class
+		String driverClass="com.mysql.cj.jdbc.Driver";
+		try {
+			Class.forName(driverClass);
+			System.out.println("Driver loaded");
+		} catch (ClassNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+//		step 2 stablish connection
+		String connectionUrl="jdbc:mysql://localhost:3306/cdac";
+		String USER="root";
+		String PASSWORD="@nujkumar26";
+		
+		try {
+			DriverManager.getConnection(connectionUrl, USER, PASSWORD);
+			System.out.println("connected databaese");
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+}

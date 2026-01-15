@@ -1,0 +1,31 @@
+package com.example8;
+import java.io.FileOutputStream;
+import java.io.IOException;
+
+
+public class FileInputOutputs {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		try {
+			FileOutputStream fs=new FileOutputStream("Student.txt");
+			try {
+				fs.write(900);
+				fs.write(950);
+			} catch (IOException e) {
+				// TODO Auto-generated catch block
+				e.printStackTrace();
+			}
+			// Step 4: Close file
+            fs.close();
+
+            System.out.println("Data written successfully");
+			
+			
+		} catch (FileNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+}

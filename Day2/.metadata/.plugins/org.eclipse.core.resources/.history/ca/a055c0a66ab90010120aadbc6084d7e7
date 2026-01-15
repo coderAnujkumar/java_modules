@@ -1,0 +1,23 @@
+package employecreationsystem;
+
+public class EmployeeCreationSystem {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Employees e1=new Employees("Anuj",10000);
+		e1.showDetails();
+		Employees e2=new Employees("Aniket",1000000);
+		e2.showDetails();
+		int choice=0;
+		do{
+			System.out.println("1.register new Employee");
+			System.out.println("2.Display Details");
+			System.out.println("-1 Exit");
+			switch(choice)
+			
+		}while(choice!=-1);
+		
+		
+	}
+
+}

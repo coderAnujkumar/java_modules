@@ -1,0 +1,18 @@
+package demoarrays;
+
+public class DemoArray {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		int[] number=new int[10];
+		number[0]=10;
+		number[2]=10;
+		number[2]=10;
+		number[3]=10;
+		
+		System.out.println(number[1]);
+		
+
+	}
+
+}

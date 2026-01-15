@@ -1,0 +1,30 @@
+package studentmanagement;
+
+public class Student {
+	//atributes
+	
+	protected int rollNumber;
+	private String name;
+	private float marks;
+	 Student(){
+		 System.out.println("after");
+		 this.name="Anuj";
+		 this.rollNumber=1;
+		 this.marks=90;
+	 }
+	
+	void display(){
+		System.out.println("Roll Number of a student="+this.rollNumber);
+		System.out.println("Name of a student is ="+name);
+		System.out.println("Marks of student="+this.marks);
+		
+	}
+	void accept(int rollNumber,String name,float marks){
+		this.name=name;
+		this.rollNumber=rollNumber;
+		this.marks=marks;
+		
+	}
+	
+	
+}

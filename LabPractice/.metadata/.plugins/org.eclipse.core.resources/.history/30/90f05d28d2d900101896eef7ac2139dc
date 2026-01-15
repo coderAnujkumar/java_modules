@@ -1,0 +1,5 @@
+package core.example;
+
+public class DBConnection {
+
+}

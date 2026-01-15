@@ -1,0 +1,13 @@
+package geometryapp;
+
+public class GeometryApplication {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Circle c1=new Circle(20,"blue");
+		c1.calculateArea();
+		c1.draw();
+
+	}
+
+}

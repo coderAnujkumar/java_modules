@@ -1,0 +1,14 @@
+package org.ycpait.studentmanagement.DAO.Impl;
+
+import java.util.List;
+
+public class StudentDaoImpl {
+	private List<Student> students;
+	public StudentDaoImpl() {
+		this.students=new ArrayList<Student>()
+	}
+	public void save(Student s) {
+		this.students.add(s);
+	}
+
+}

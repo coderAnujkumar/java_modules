@@ -1,0 +1,6 @@
+@Fun
+public interface Printable {
+	 void print{
+		
+	}
+}

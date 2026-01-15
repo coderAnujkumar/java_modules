@@ -1,0 +1,116 @@
+{\rtf1\ansi\ansicpg1252\cocoartf2867
+\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;\f1\fnil\fcharset0 Menlo-BoldItalic;}
+{\colortbl;\red255\green255\blue255;\red204\green108\blue29;\red204\green108\blue29;\red217\green232\blue247;
+\red230\green230\blue250;\red18\green144\blue195;\red249\green250\blue244;\red102\green225\blue248;\red128\green128\blue128;
+\red30\green181\blue64;\red121\green171\blue255;\red104\green151\blue187;\red242\green242\blue0;\red167\green236\blue33;
+\red141\green218\blue248;\red243\green236\blue121;\red23\green198\blue163;}
+{\*\expandedcolortbl;;\csgenericrgb\c80000\c42353\c11373;\csgenericrgb\c80000\c42353\c11373;\csgenericrgb\c85098\c90980\c96863;
+\csgenericrgb\c90196\c90196\c98039;\csgenericrgb\c7059\c56471\c76471;\csgenericrgb\c97647\c98039\c95686;\csgenericrgb\c40000\c88235\c97255;\csgenericrgb\c50196\c50196\c50196;
+\csgenericrgb\c11765\c70980\c25098;\csgenericrgb\c47451\c67059\c100000;\csgenericrgb\c40784\c59216\c73333;\csgenericrgb\c94902\c94902\c0;\csgenericrgb\c65490\c92549\c12941;
+\csgenericrgb\c55294\c85490\c97255;\csgenericrgb\c95294\c92549\c47451;\csgenericrgb\c9020\c77647\c63922;}
+\paperw11900\paperh16840\margl1440\margr1440\vieww11520\viewh8400\viewkind0
+\deftab720
+\pard\pardeftab720\partightenfactor0
+
+\f0\fs24 \cf2 NAME=Anuj Kumar\
+PRN=250843420009\
+gmail=anuj.dtu.a11@gmail.com\
+Phone no=9654127968\
+\
+//Question 1\
+\
+\pard\pardeftab720\partightenfactor0
+\cf3 package\cf4  Assigment\cf5 ;\cf0 \
+\
+\cf3 import\cf4  java\cf5 .\cf4 util\cf5 .\cf4 Scanner\cf5 ;\cf0 \
+\
+\cf3 public\cf4  \cf3 class\cf4  \cf6 Assigment2\cf4  \cf7 \{\cf0 \
+\
+\pard\pardeftab720\partightenfactor0
+\cf4     \cf3 static\cf4  \cf3 class\cf4  \cf6 TwoStacks\cf4  \cf7 \{\cf0 \
+\cf4         \cf3 int\cf4  \cf8 arr\cf7 []\cf5 ;\cf0 \
+\cf4         \cf3 int\cf4  \cf8 size\cf5 ;\cf0 \
+\cf4         \cf3 int\cf4  \cf8 top1\cf5 ,\cf4  \cf8 top2\cf5 ;\cf0 \
+\
+\cf4         \cf9 // Constructor\cf0 \
+\cf4         \cf10 TwoStacks\cf7 (\cf3 int\cf4  \cf11 n\cf7 )\cf4  \cf7 \{\cf0 \
+\cf4             \cf8 size\cf4  \cf5 =\cf4  \cf11 n\cf5 ;\cf0 \
+\cf4             \cf8 arr\cf4  \cf5 =\cf4  \cf3 new\cf4  \cf3 int\cf7 [\cf11 n\cf7 ]\cf5 ;\cf0 \
+\cf4             \cf8 top1\cf4  \cf5 =\cf4  \cf5 -\cf12 1\cf5 ;\cf4        \cf9 // Stack1 starts from left\cf0 \
+\cf4             \cf8 top2\cf4  \cf5 =\cf4  \cf11 n\cf5 ;\cf4         \cf9 // Stack2 starts from right\cf0 \
+\cf4         \cf7 \}\cf0 \
+\
+\cf4         \cf9 // Push in Stack1\cf0 \
+\cf4         \cf3 void\cf4  \cf10 push1\cf7 (\cf3 int\cf4  \cf11 x\cf7 )\cf4  \cf7 \{\cf0 \
+\cf4             \cf9 // Check space between two stacks\cf0 \
+\cf4             \cf3 if\cf4  \cf7 (\cf8 top1\cf4  \cf5 <\cf4  \cf8 top2\cf4  \cf5 -\cf4  \cf12 1\cf7 )\cf4  \cf7 \{\cf0 \
+\cf4                 \cf8 top1\cf5 ++;\cf0 \
+\cf4                 \cf8 arr\cf7 [\cf8 top1\cf7 ]\cf4  \cf5 =\cf4  \cf11 x\cf5 ;\cf0 \
+\cf4             \cf7 \}\cf0 \
+\cf4         \cf7 \}\cf0 \
+\
+\cf4         \cf9 // Push in Stack2\cf0 \
+\cf4         \cf3 void\cf4  \cf10 push2\cf7 (\cf3 int\cf4  \cf11 x\cf7 )\cf4  \cf7 \{\cf0 \
+\cf4             \cf3 if\cf4  \cf7 (\cf8 top1\cf4  \cf5 <\cf4  \cf8 top2\cf4  \cf5 -\cf4  \cf12 1\cf7 )\cf4  \cf7 \{\cf0 \
+\cf4                 \cf8 top2\cf5 --;\cf0 \
+\cf4                 \cf8 arr\cf7 [\cf8 top2\cf7 ]\cf4  \cf5 =\cf4  \cf11 x\cf5 ;\cf0 \
+\cf4             \cf7 \}\cf0 \
+\cf4         \cf7 \}\cf0 \
+\
+\cf4         \cf9 // Pop from Stack1\cf0 \
+\cf4         \cf3 int\cf4  \cf10 pop1\cf7 ()\cf4  \cf7 \{\cf0 \
+\cf4             \cf3 if\cf4  \cf7 (\cf8 top1\cf4  \cf5 ==\cf4  \cf5 -\cf12 1\cf7 )\cf4  \cf7 \{\cf0 \
+\cf4                 \cf3 return\cf4  \cf5 -\cf12 1\cf5 ;\cf0 \
+\cf4             \cf7 \}\cf0 \
+\cf4             \cf3 return\cf4  \cf8 arr\cf7 [\cf8 top1\cf5 --\cf7 ]\cf5 ;\cf0 \
+\cf4         \cf7 \}\cf0 \
+\
+\cf4         \cf9 // Pop from Stack2\cf0 \
+\cf4         \cf3 int\cf4  \cf10 pop2\cf7 ()\cf4  \cf7 \{\cf0 \
+\cf4             \cf3 if\cf4  \cf7 (\cf8 top2\cf4  \cf5 ==\cf4  \cf8 size\cf7 )\cf4  \cf7 \{\cf0 \
+\cf4                 \cf3 return\cf4  \cf5 -\cf12 1\cf5 ;\cf0 \
+\cf4             \cf7 \}\cf0 \
+\cf4             \cf3 return\cf4  \cf8 arr\cf7 [\cf8 top2\cf5 ++\cf7 ]\cf5 ;\cf0 \
+\cf4         \cf7 \}\cf0 \
+\cf4     \cf7 \}\cf0 \
+\
+\cf4     \cf3 public\cf4  \cf3 static\cf4  \cf3 void\cf4  \cf10 main\cf7 (\cf6 String\cf7 []\cf4  \cf11 args\cf7 )\cf4  \cf7 \{\cf0 \
+\
+\cf4         \cf6 Scanner\cf4  \cf13 \ul \ulc13 sc\cf4 \ulnone  \cf5 =\cf4  \cf3 new\cf4  \cf14 Scanner\cf7 (\cf6 System\cf5 .
+\f1\i\b \cf15 in
+\f0\i0\b0 \cf7 )\cf5 ;\cf0 \
+\cf4         \cf6 TwoStacks\cf4  \cf13 ts\cf4  \cf5 =\cf4  \cf3 new\cf4  \cf14 TwoStacks\cf7 (\cf12 100\cf7 )\cf5 ;\cf4   \cf9 // array size 100\cf0 \
+\
+\cf4         \cf3 while\cf4  \cf7 (\cf16 sc\cf5 .\cf14 hasNext\cf7 ())\cf4  \cf7 \{\cf0 \
+\cf4             \cf6 String\cf4  \cf13 op\cf4  \cf5 =\cf4  \cf16 sc\cf5 .\cf14 next\cf7 ()\cf5 ;\cf0 \
+\
+\cf4             \cf3 switch\cf4  \cf7 (\cf16 op\cf7 )\cf4  \cf7 \{\cf0 \
+\
+\cf4                 \cf3 case\cf4  \cf17 "push1"\cf5 :\cf0 \
+\cf4                     \cf16 ts\cf5 .\cf14 push1\cf7 (\cf16 sc\cf5 .\cf14 nextInt\cf7 ())\cf5 ;\cf0 \
+\cf4                     \cf3 break\cf5 ;\cf0 \
+\
+\cf4                 \cf3 case\cf4  \cf17 "push2"\cf5 :\cf0 \
+\cf4                     \cf16 ts\cf5 .\cf14 push2\cf7 (\cf16 sc\cf5 .\cf14 nextInt\cf7 ())\cf5 ;\cf0 \
+\cf4                     \cf3 break\cf5 ;\cf0 \
+\
+\cf4                 \cf3 case\cf4  \cf17 "pop1"\cf5 :\cf0 \
+\cf4                     \cf6 System\cf5 .
+\f1\i\b \cf15 out
+\f0\i0\b0 \cf5 .\cf14 println\cf7 (\cf16 ts\cf5 .\cf14 pop1\cf7 ())\cf5 ;\cf0 \
+\cf4                     \cf3 break\cf5 ;\cf0 \
+\
+\cf4                 \cf3 case\cf4  \cf17 "pop2"\cf5 :\cf0 \
+\cf4                     \cf6 System\cf5 .
+\f1\i\b \cf15 out
+\f0\i0\b0 \cf5 .\cf14 println\cf7 (\cf16 ts\cf5 .\cf14 pop2\cf7 ())\cf5 ;\cf0 \
+\cf4                     \cf3 break\cf5 ;\cf0 \
+\
+\cf4                 \cf3 default\cf5 :\cf0 \
+\cf4                     \cf3 return\cf5 ;\cf0 \
+\cf4             \cf7 \}\cf0 \
+\cf4         \cf7 \}\cf0 \
+\cf4     \cf7 \}\cf0 \
+\pard\pardeftab720\partightenfactor0
+\cf7 \}\cf0 \
+}

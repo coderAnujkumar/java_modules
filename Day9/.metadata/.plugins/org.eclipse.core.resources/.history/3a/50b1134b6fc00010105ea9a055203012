@@ -1,0 +1,5 @@
+package org.ycpait.studentmanagement.DAO.Impl;
+
+public class StudentDaoImpl {
+
+}

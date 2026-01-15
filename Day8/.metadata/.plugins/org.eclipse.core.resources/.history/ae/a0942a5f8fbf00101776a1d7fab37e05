@@ -1,0 +1,21 @@
+package org.ycpait.multythreading;
+
+public class MyThread extends Thread{
+	@Override
+	public void run() {
+		
+		Thread c=Thread.currentThread();
+	
+		System.out.println("In Run()"+c.getName());
+		System.out.println(c.getPriority());
+		
+	}
+	public static void main(String[] args) {
+		MyThread t=new MyThread();
+		t.setPriority(Thread.MAX_PRIORITY);
+		t.setPriority(Th;
+		
+		t.start();
+	}
+
+}

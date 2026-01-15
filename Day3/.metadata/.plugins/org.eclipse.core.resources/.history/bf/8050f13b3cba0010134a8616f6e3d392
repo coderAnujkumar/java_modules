@@ -1,0 +1,7 @@
+package employecreationsystem;
+
+public class WageEmployee {
+	private int hours;
+	private int rate; 
+
+}

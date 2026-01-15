@@ -1,0 +1,12 @@
+import java.io.IOException;
+public class DemoThrows {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		IOException e=new IOException();
+		try {
+		throw e;
+		}catch(IO)
+	}
+
+}

@@ -1,0 +1,14 @@
+
+public class DemofileWrite {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		FileOutputstream fos=null;
+		try {
+			
+		}
+		fos=new FileOutputstream("copyread.txt");
+
+	}
+
+}

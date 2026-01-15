@@ -1,0 +1,18 @@
+package studentmanagement;
+
+public class StudentManagmentApplication {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Student s;
+		
+//		System.out.println(s);   gives error
+		s=new Student();
+		System.out.println(s);
+		System.out.println(s.name);
+		System.out.println(s.rollNumber);
+		System.out.println(s.marks);
+		s.display();
+	}
+
+}

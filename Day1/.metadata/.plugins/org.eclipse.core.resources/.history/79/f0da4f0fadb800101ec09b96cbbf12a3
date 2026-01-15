@@ -1,0 +1,10 @@
+package number_of_Digit;
+
+public class NumberOfDigit {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

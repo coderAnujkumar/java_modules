@@ -1,0 +1,19 @@
+package geometryapp;
+
+public class Circle extends Shape {
+	private float radius;
+//	private String color;
+	
+	public Circle(float radius, String color) {
+		super(color);
+		this.radius = radius;
+		//this.color = color;
+	}
+
+	public float calculateArea() {
+		return 3.14f*(radius)*(radius);
+	}
+	// Overridden method.
+	public void draw() {}
+
+}

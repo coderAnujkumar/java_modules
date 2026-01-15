@@ -1,0 +1,12 @@
+package com.example8;
+import java.io.FileOutputStream;
+
+
+public class FileInputOutputs {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		FileOutputStream fs=new FileOutputStream("Student.txt");
+	}
+
+}

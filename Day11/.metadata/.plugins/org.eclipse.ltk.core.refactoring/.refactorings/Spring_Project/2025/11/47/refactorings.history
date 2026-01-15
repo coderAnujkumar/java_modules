@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;HelloService.java&apos; to &apos;Spring_Project/src/main/java/example.spring.core&apos;&#x0A;- Original project: &apos;Spring_Project&apos;&#x0A;- Destination element: &apos;Spring_Project/src/main/java/example.spring.core&apos;&#x0A;- Original element: &apos;example.spring.core.HelloService.java&apos;" description="Copy compilation unit" destination="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;example.spring.core" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;example.spring.core{HelloService.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1763794304225" units="1" version="1.0"/>
+</session>

@@ -1,0 +1,45 @@
+package org.ycpait.studentmanagement.DAO.Impl;
+
+import java.util.ArrayList;
+import java.util.List;
+
+import org.ycpait.studentmanagement.Exception.StudentNotFoundException;
+import org.ycpait.studentmanagement.entity.Student;
+
+public class StudentDaoImpl {
+	private List<Student> students;
+	public StudentDaoImpl() {
+		this.students=new ArrayList<Student>();
+	}
+	public void save(Student s) {
+		this.students.add(s);
+	}
+	public List<Student> findAll(){
+		return students;
+	}
+	public Student findOne(int rollNumber) {
+		 boolean found = false;
+      	 // search student in an array;
+      	for(Student foundSudent:students) {
+      		if(foundSudent!=null) {
+      			// if student roll from array is eq to accept 
+      			if(foundSudent.getRollNumber()==rollNumber) {
+      				System.out.println(foundSudent);
+      				found = true;
+      				break;
+      			}
+      		}
+      	}
+      	
+      	if (!found) {
+      		//Generate user define exception ; 
+              try {
+              	StudentNotFoundException e=new StudentNotFoundException("Student with roll number "+ rollNumber +" not found!");
+                  throw e;
+              } catch (StudentNotFoundException e) {
+                  System.out.println(e.getMessage());
+              }
+          }
+      	}
+
+}

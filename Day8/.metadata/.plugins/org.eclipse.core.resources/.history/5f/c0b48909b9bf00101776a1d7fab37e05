@@ -1,0 +1,12 @@
+import java.util.function.Predicate;
+
+public class FunctionalDemo {
+	public static void main(String[] args) {
+		Predicate<String> p;
+		p=(s)->s.equals("mumbai");
+		System.out.println(p.test("mumbai"));
+		Function<String,Integer> t;
+		t=
+	}
+
+}

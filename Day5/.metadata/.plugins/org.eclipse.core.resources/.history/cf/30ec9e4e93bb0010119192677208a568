@@ -1,0 +1,6 @@
+package org.ycp.studentmanagmentapp.entity;
+
+public class Student {
+	private int rollNumber;
+	private Address postalAddress;
+}

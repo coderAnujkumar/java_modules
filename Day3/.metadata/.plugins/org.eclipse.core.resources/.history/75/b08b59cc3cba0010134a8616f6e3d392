@@ -1,0 +1,16 @@
+package employecreationsystem;
+
+public class WageEmployee extends Employees{
+	private int hours;
+	private int rate;
+	public WageEmployee(String name, double basicSalary, int hours, int rate) {
+		super(name, basicSalary);
+		this.hours = hours;
+		this.rate = rate;
+	} 
+	
+	public int calculatorSalary() {
+		return basicSalary+hours*rate;
+	}
+
+}

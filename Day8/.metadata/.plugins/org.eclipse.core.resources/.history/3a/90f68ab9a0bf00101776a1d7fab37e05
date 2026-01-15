@@ -1,0 +1,12 @@
+package org.ycpait.bankapp;
+
+import org.ycpait.bankapp.entity.Account;
+
+public class BankApplication {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		Account a=new Account();
+	}
+
+}

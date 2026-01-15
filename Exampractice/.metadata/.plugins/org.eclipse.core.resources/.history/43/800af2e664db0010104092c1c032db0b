@@ -1,0 +1,20 @@
+package com.example5;
+
+import java.util.Scanner;
+
+public class AgeCheck {
+	public void CheckAge (int age)throws InvalidAgeException{
+		if()
+	}
+	
+	public static void main(String[] args) {
+		Scanner sc=new Scanner(System.in);
+		System.out.println("enter Age of student");
+		int age=sc.nextInt();
+		if(age<18) {
+			
+		}
+		
+	}
+	
+}

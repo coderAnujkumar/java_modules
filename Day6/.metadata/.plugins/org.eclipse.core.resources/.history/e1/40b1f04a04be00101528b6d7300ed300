@@ -1,0 +1,6 @@
+import java.util.*;
+public class StudentNotFoundException extends Exception{
+	Scanner sc=new Scanner(System.in);
+	System.out.println("enter roll number");
+	
+}

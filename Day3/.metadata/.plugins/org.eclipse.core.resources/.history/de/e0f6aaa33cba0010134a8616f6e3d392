@@ -1,0 +1,6 @@
+package employecreationsystem;
+
+public class Manager {
+	private int incentives;
+
+}

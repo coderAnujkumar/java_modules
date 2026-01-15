@@ -1,0 +1,22 @@
+package geometryapp;
+
+public class Rectangle extends Shape{
+//	private String color;
+	private float length;
+	private float breadth;
+	
+	public Rectangle(String color, float length, float breadth) {
+		super(color);
+		this.color = color;
+		this.length = length;
+		this.breadth = breadth;
+	}
+	public float calculateArea() {
+		return length*breadth;
+	}
+	public void draw() {
+		System.out.println("Area of Circle is "+calculateArea());
+		System.out.println("Rectangle drwa using color"+this.color);
+	}
+
+}

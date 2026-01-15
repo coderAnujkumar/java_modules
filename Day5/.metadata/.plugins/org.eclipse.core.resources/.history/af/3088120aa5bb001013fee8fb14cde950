@@ -1,0 +1,5 @@
+
+public class DemoRegularInnerClass {
+	// regular inner class
+	class iner{};
+}

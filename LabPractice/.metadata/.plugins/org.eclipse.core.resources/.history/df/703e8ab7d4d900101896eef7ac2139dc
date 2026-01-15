@@ -1,0 +1,20 @@
+package core.example;
+import java.sql.*;
+
+public class StudentCRUD {
+	public static void insert (String name,int age,String course) {
+		String sqlQuery="Insert into students(name,age,course) values(?,?,?)";
+		
+		try(Connection con=DBConnection.getConnection();
+			PreparedStatement ps=con.prepareStatement(sqlQuery)) {
+			
+			
+			ps.setString(1,name);
+			ps.setInt(2,age);
+			ps.setString(3,"java");
+		} catch (SQLException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+}

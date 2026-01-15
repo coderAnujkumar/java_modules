@@ -1,0 +1,20 @@
+import java.io.FileNotFoundException;
+import java.io.FileOutputstream;
+
+public class DemofileWrite {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		FileOutputstream fos=null;
+		try {
+			fos=new FileOutputstream("copyread.txt");
+		}catch (FileNotFoundException e) {
+  
+  
+            e.printStackTrace(); // prints full stack trace for debugging
+        }
+		
+
+	}
+
+}

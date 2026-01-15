@@ -1,0 +1,73 @@
+package studentmanagement;
+
+public class Student {
+	//atributes
+	private static int count;
+	protected int rollNumber;
+	private String name;
+	private float marks;
+	 Student(){
+		 System.out.println("after");
+		 this.name="Anuj";
+		 this.rollNumber=1;
+		 this.marks=90;
+	 }
+	 Student(int rollNumber,String name,float marks){
+		 	count++;
+		 	this.name=name;
+			this.rollNumber=count;
+			this.marks=marks;
+	 }
+	public void setMarks(float marks) {
+		this.marks=marks;
+	}
+	public float getMarks() {
+		return this.marks;
+	}
+	public void setName(String name) {
+		this.name=name;
+	}
+	public String getName() {
+		return this.name;
+	}
+	public void setRollNumber(int rollNumber) {
+		
+		this.rollNumber=rollNumber;
+	}
+	public int getRollNumber() {
+		return this.rollNumber;
+	}
+	void display(){
+		System.out.println("Roll Number of a student="+this.rollNumber);
+		System.out.println("Name of a student is ="+name);
+		System.out.println("Marks of student="+this.marks);
+		
+	}
+//	void accept(int rollNumber,String name,float marks){
+//		this.name=name;
+//		this.rollNumber=rollNumber;
+//		this.marks=marks;
+//	}
+//	
+//	void display(String format) {
+//		System.out.println("RollNumber\tName\t marks");
+//		for(int i=1;i<17;i++) {
+//			System.out.print(format);
+//		}
+//		System.out.println();
+//		System.out.println(this.rollNumber+" \t       " + this.name + "\t  "+ this.marks+"\t ");
+//		
+//	}
+	
+	public static  int getCount() {
+		return count;
+	}
+	
+	
+	
+	
+	
+}
+
+
+

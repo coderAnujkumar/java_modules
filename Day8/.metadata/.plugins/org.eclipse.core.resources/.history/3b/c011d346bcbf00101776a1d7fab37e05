@@ -1,0 +1,30 @@
+import java.util.ArrayList;
+import java.util.Iterator;
+import java.util.List;
+
+public class DemoProcessing {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		List<String> cities;
+		cities = new ArrayList();
+		cities.add("Mumbai");
+		cities.add("Delhi");
+		cities.add("Pune");
+		cities.add("Mysure");
+		cities.add("Manglore");
+		List<String> citieswithm =new ArrayList<String>();
+		
+		for(String city: cities ) {
+			if(city.startsWith("M")) {
+				
+				System.out.println(citieswithm.add(city));
+				
+			}
+		}
+	
+		
+
+	}
+
+}

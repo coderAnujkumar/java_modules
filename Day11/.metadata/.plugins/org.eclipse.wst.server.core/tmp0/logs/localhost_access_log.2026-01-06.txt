@@ -1,0 +1,3 @@
+0:0:0:0:0:0:0:1 - - [06/Jan/2026:13:49:42 +0530] "GET /LoginSessionJSP/servlet/com.example.servlet.LoginServlet HTTP/1.1" 404 816
+0:0:0:0:0:0:0:1 - - [06/Jan/2026:13:49:42 +0530] "GET /favicon.ico HTTP/1.1" 404 763
+0:0:0:0:0:0:0:1 - - [06/Jan/2026:13:52:45 +0530] "GET /LoginSessionJSP/Index.html HTTP/1.1" 200 381

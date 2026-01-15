@@ -1,0 +1,59 @@
+<!-- <!DOCTYPE html>
+<html>
+<body bgcolor="cyan" display="center">
+<h1>Enter you details.</h1>
+<form action ="getBmi">
+<pre>
+Name:        <input type="text" name="myName"/>
+weight(kg):  <input type="number" name="myWeight"/>
+Height(Cm):  <input type="number" name="myHeight"/>
+<input type="submit" value="get BMI"/>
+</pre>
+</form>
+
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body {
+        background-color: cyan;
+        display: flex;
+        justify-content: center;  /* Horizontal center */
+        align-items: center;      /* Vertical center */
+        height: 100vh;            /* Full screen height */
+        margin: 0;
+        font-family: Arial;
+    }
+
+    .form-box {
+        background: white;
+        padding: 20px 40px;
+        border-radius: 10px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="form-box">
+    <h1>Enter your details</h1>
+    <form action="getBmi" method="post">
+        <label>Name:</label>
+        <input type="text" name="myName"><br><br>
+
+        <label>Weight (kg):</label>
+        <input type="number" name="myWeight"><br><br>
+
+        <label>Height (cm):</label>
+        <input type="number" name="myHeight"><br><br>
+
+        <input type="submit" value="Get BMI">
+    </form>
+</div>
+
+</body>
+</html>

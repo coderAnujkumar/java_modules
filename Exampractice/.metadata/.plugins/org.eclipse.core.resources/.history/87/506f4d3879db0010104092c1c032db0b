@@ -1,0 +1,22 @@
+package com.example8;
+
+import java.io.FileInputStream;
+import java.io.FileNotFoundException;
+
+
+public class ReadFileDemo {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		FileInputStream fis = null;   // Step 1: Declare reference
+		try {
+			fis =new FileInputStream("data.txt");
+			
+			int data=fis.read();
+		} catch (FileNotFoundException e) {
+			// TODO Auto-generated catch block
+			e.printStackTrace();
+		}
+	}
+
+}

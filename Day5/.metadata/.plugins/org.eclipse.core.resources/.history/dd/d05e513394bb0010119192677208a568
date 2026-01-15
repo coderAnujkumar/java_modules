@@ -1,0 +1,15 @@
+package org.ycp.studentmanagmentapp.entity;
+
+public class Student {
+	private int rollNumber;
+	private Address postalAddress;
+	private Trainer instruction;
+	
+	public Student(int rollNumber, Address postalAddress, Trainer instruction) {
+		super();
+		this.rollNumber = rollNumber;
+		this.postalAddress = postalAddress;
+		this.instruction = instruction;
+	}
+}
+

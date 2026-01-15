@@ -1,0 +1,13 @@
+package employecreationsystem;
+
+public class Manager extends Employees {
+	private int incentives;
+
+	public Manager(String name, double basicSalary, int incentives) {
+		super(name, basicSalary);
+		this.incentives = incentives;
+	}
+	
+	
+
+}

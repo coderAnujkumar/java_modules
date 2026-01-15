@@ -1,0 +1,31 @@
+package org.ycpait.bankapp.entity;
+
+public class Account {
+	private int balance;
+	
+	public int getBalance() {
+		return balance;
+	}
+	public void setBalance(int balance) {
+		this.balance = balance;
+	}
+	public Account(int balance) {
+		super();
+		this.balance = balance;
+	}
+	public void withdraw(int amount) 
+	{
+		this.balance=this.balance-amount;
+	};
+	@Override
+	public String toString() {
+		return "Account [balance=" + balance + ", getBalance()=" + getBalance() + ", getClass()=" + getClass()
+				+ ", hashCode()=" + hashCode() + ", toString()=" + super.toString() + "]";
+	}
+	public void deposit(int amount) 
+	{
+		this.balance=this.balance+amount;
+	};
+	
+
+}

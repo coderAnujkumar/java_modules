@@ -1,0 +1,12 @@
+package com.example4;
+
+public class Report implements Printable , Showable{
+
+	@Override
+	public void print() {
+		// TODO Auto-generated method stub
+		System.out.println("Print called");
+		
+	}
+
+}

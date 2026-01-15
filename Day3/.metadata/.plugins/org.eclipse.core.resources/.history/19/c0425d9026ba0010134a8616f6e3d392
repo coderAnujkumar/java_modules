@@ -1,0 +1,8 @@
+package geometryapp;
+
+public class Shape {
+	protected String color;
+	
+	this.color=color
+	
+}

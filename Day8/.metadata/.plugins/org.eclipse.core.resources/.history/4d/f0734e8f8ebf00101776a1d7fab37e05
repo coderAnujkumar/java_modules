@@ -1,0 +1,21 @@
+package org.ycpait.multythreading;
+
+public class MyThread extends Thread{
+	@Override
+	public void run() {
+		Thread a=Thread.currentThread();
+		Thread b=Thread.currentThread();
+		Thread c=Thread.currentThread();
+		
+		System.out.println("In Run()"+a.getName());
+		System.out.println("In Run()"+b.getName());
+		System.out.println("In Run()"+c.getName());
+		sys
+		
+	}
+	public static void main(String[] args) {
+		MyThread t=new MyThread();
+		t.start();
+	}
+
+}

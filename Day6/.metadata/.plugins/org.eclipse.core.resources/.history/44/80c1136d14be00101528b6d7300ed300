@@ -1,0 +1,9 @@
+package org.astudentmanagement;
+
+public class StudentNotFoundException extends Exception {
+	
+	    	
+	    StudentNotFoundException(String message) {
+	        super(message);
+	    }	
+}

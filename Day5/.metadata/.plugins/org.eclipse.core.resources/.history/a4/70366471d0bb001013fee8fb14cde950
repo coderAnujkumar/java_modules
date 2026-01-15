@@ -1,0 +1,5 @@
+
+public interface FunctionalInterfaces {
+	String join(String s1,String s2);
+
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy 4 elements to &apos;EmployeePayrollWebApp/src/main/java/example.jdbc&apos;&#x0A;- Original project: &apos;Connection_practice&apos;&#x0A;- Destination element: &apos;EmployeePayrollWebApp/src/main/java/example.jdbc&apos;&#x0A;- Original elements:&#x0A;     example.jdbc.JdbcUtils.java&#x0A;     example.jdbc.DaoInterface.java&#x0A;     example.jdbc.Employee.java&#x0A;     example.jdbc.EmployeeDao.java" description="Copy compilation units" destination="=EmployeePayrollWebApp/src\/main\/java&lt;example.jdbc" element1="/src&lt;example.jdbc{JdbcUtils.java" element2="/src&lt;example.jdbc{DaoInterface.java" element3="/src&lt;example.jdbc{Employee.java" element4="/src&lt;example.jdbc{EmployeeDao.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1763580085323" units="4" version="1.0"/>
+</session>
